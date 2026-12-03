@@ -3,7 +3,7 @@
   "name": "ticketmaster-resale-notifier",
   "version": "1.0.0",
   "description": "A script to monitor Ticketmaster resale tickets",
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.25.1",
   "main": "script.ts",
   "scripts": {
     "start": "node --env-file=.env --import tsx script.ts",
@@ -15,6 +15,6 @@
     "typescript": "7.0.2"
   },
   "volta": {
-    "node": "26.13.1"
+    "node": "26.14.0"
   }
 }
